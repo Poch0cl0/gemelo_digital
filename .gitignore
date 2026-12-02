@@ -6,3 +6,7 @@ datos/gemelo/*.bak
 .env
 .venv-langflow/
 
+node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
